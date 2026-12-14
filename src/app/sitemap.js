@@ -17,18 +17,6 @@ export default function sitemap() {
       changeFrequency: "weekly",
       priority: 0.9,
     },
-    {
-      url: `${SITE_URL}/ebook`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
-    {
-      url: `${SITE_URL}/ebook/free`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.85,
-    },
   ];
 
   const blogRoutes = blogPostsData.posts.map((post) => ({

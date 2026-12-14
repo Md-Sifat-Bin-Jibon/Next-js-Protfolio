@@ -1,0 +1,16 @@
+{
+  "githubProfile": "https://github.com/Md-Sifat-Bin-Jibon",
+  "projects": [
+    {
+      "name": "VidSearch",
+      "role": "Creator & Maintainer",
+      "description": "Open-source AI computer-vision tool for natural-language search inside videos — find any moment by describing it.",
+      "url": "https://github.com/Md-Sifat-Bin-Jibon/vidsearch",
+      "stats": [
+        { "label": "Stars", "value": "10" },
+        { "label": "Forks", "value": "23" },
+        { "label": "Contributors", "value": "20+" }
+      ]
+    }
+  ]
+}

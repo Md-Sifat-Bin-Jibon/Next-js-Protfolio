@@ -4,7 +4,14 @@ import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import { Typewriter } from "react-simple-typewriter";
 import { MdEmail, MdArrowDownward } from "react-icons/md";
-import { FaGithub, FaLinkedin, FaCode } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaCode, FaFacebook, FaYoutube } from "react-icons/fa";
+
+const socialStats = [
+  { label: "LinkedIn", value: "1,425", unit: "followers", url: "https://www.linkedin.com/in/mdsifatbinjibon/", Icon: FaLinkedin, color: "text-blue-600" },
+  { label: "GitHub", value: "145", unit: "followers", url: "https://github.com/Md-Sifat-Bin-Jibon", Icon: FaGithub, color: "text-black" },
+  { label: "Facebook", value: "4.5K", unit: "followers", url: "", Icon: FaFacebook, color: "text-[#1877F2]" },
+  { label: "YouTube", value: "7.05K", unit: "subscribers", url: "", Icon: FaYoutube, color: "text-red-600" },
+];
 
 function Hero() {
   const [isVisible, setIsVisible] = useState(false);
@@ -47,7 +54,7 @@ function Hero() {
             <div className="relative w-32 h-32">
               <Image
                 src="/profpic.jpg"
-                alt="Md Sifat Bin Jibon - Blockchain Developer at R3, CEO at FluvoSoft, Founder of AKINO, Former UIU Developers HUB member"
+                alt="Md Sifat Bin Jibon - Junior Product Manager at FluvoSoft and Software Engineer"
                 fill
                 sizes="128px"
                 priority
@@ -79,16 +86,16 @@ function Hero() {
             }`}
           >
             <div className="inline-block bg-gray-100 text-black px-4 py-2 rounded-lg text-base md:text-lg font-medium max-w-xl">
-              Mid level Blockchain Developer at R3 · CEO at FluvoSoft · Founder
-              of{" "}
+              Junior Product Manager at{" "}
               <a
-                href="https://www.akino.store"
+                href="https://www.fluvosoft.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-blue-600 hover:underline font-semibold"
               >
-                AKINO
-              </a>
+                FluvoSoft
+              </a>{" "}
+              · Software Engineer
             </div>
           </div>
 
@@ -101,35 +108,11 @@ function Hero() {
             }`}
           >
             <p className="text-lg text-gray-700 leading-relaxed">
-              I&apos;m a passionate{" "}
-              <span className="font-bold text-blue-600">
-                Blockchain Developer in Bangladesh
-              </span>{" "}
-              and technology leader specializing in distributed ledger
-              technologies and enterprise solutions. As a{" "}
-              <span className="font-bold text-blue-600">Blockchain Developer</span>{" "}
-              at <span className="font-semibold">R3</span>, I build innovative
-              Corda-based applications, while as CEO at{" "}
-              <span className="font-semibold">FluvoSoft</span>, I lead
-              technical strategy and drive digital transformation initiatives.
-              As founder of{" "}
-              <a
-                href="https://www.akino.store"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-semibold text-blue-600 hover:underline"
-              >
-                AKINO
-              </a>
-              , a premium clothing brand in Bangladesh, I grew brand valuation
-              from ৳0 to ৳152,000 through men&apos;s fashion, oversized
-              streetwear, and our online store at akino.store. As a former member
-              of{" "}
-              <span className="font-semibold">UIU Developers HUB</span> at{" "}
-              <span className="font-semibold">United International University (UIU)</span>
-              , I conducted React Orbit and Hackathon Preparation workshops. I
-              love working with cutting-edge frameworks and creating scalable
-              enterprise solutions.
+              Software engineer turned{" "}
+              <span className="font-semibold text-black">product manager</span>.
+              I build and ship products people use — from apps on Google Play to
+              web tools — and love turning ideas into roadmaps, roadmaps into
+              releases, and releases into real growth.
             </p>
           </div>
 
@@ -205,6 +188,31 @@ function Hero() {
             >
               <MdEmail size={24} />
             </a>
+          </div>
+
+          {/* Social followers */}
+          <div
+            className={`w-full max-w-3xl grid grid-cols-2 md:grid-cols-4 gap-4 transition-all duration-1000 delay-700 ${
+              isVisible ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
+            }`}
+            aria-label="Social media followers"
+          >
+            {socialStats.map(({ label, value, unit, url, Icon, color }) => {
+              const Tag = url ? "a" : "div";
+              return (
+                <Tag
+                  key={label}
+                  {...(url ? { href: url, target: "_blank", rel: "noopener noreferrer" } : {})}
+                  className="flex flex-col items-center rounded-2xl border border-gray-200 bg-white/80 py-5 shadow-sm hover:shadow-md hover:border-[#dfb425] transition-all"
+                >
+                  <Icon className={color} size={26} aria-hidden />
+                  <span className="mt-2 text-2xl md:text-3xl font-bold text-black">{value}</span>
+                  <span className="text-xs text-gray-500">
+                    {label} {unit}
+                  </span>
+                </Tag>
+              );
+            })}
           </div>
         </div>
       </div>

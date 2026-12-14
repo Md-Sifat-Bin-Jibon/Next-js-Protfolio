@@ -2,10 +2,33 @@ import React from "react";
 
 const experiences = [
   {
+    company: "FluvoSoft",
+    role: "Junior Product Manager",
+    location: "",
+    period: "September 2025 — Present",
+    url: "https://www.linkedin.com/company/fluvo-soft",
+    points: [
+      "Shaping product roadmaps and priorities for FluvoSoft's in-house apps and automation products.",
+      "Working with engineering and design to define features, specs, and release plans.",
+      "Tracking user feedback and product metrics to guide iterations.",
+    ],
+  },
+  {
+    company: "UIU Developers Hub",
+    role: "Frontend Instructor",
+    location: "",
+    period: "February 2024 — Present",
+    url: "",
+    points: [
+      "Coordinated frontend course projects, ensuring adherence to coding standards and best practices.",
+      "Conducted comprehensive code reviews and project analyses, identifying and resolving issues in students' frontend implementations.",
+    ],
+  },
+  {
     company: "AKINO",
     role: "Founder",
     location: "Bangladesh",
-    period: "Present",
+    period: "April 2026 — September 2026",
     url: "https://www.akino.store",
     linkLabel: "akino.store",
     points: [
@@ -15,10 +38,23 @@ const experiences = [
     ],
   },
   {
+    company: "Bangladesh Military Museum",
+    role: "Software Consultant",
+    location: "",
+    period: "February 2026 — March 2026",
+    url: "",
+    points: [
+      "Identified and resolved bugs in VR gaming applications to improve overall stability and user experience.",
+      "Reduced software latency and application startup time through performance optimization.",
+      "Identified and fixed website security vulnerabilities to improve system security.",
+      "Resolved QR code redirection and routing issues to ensure reliable user access.",
+    ],
+  },
+  {
     company: "R3",
     role: "Mid level Blockchain Developer",
     location: "",
-    period: "September 2025 — Present",
+    period: "September 2025 — February 2026",
     url: "https://www.linkedin.com/company/r3cev-llc",
     points: [
       "Building distributed ledger solutions and smart contract workflows on Corda.",
@@ -27,39 +63,28 @@ const experiences = [
     ],
   },
   {
-    company: "FluvoSoft",
-    role: "Chief Executive Officer (CEO)",
+    company: "BD Calling IT Ltd",
+    role: "Software Engineer I",
     location: "",
-    period: "September 2025 — Present",
-    url: "https://www.linkedin.com/company/fluvo-soft",
-    points: [
-      "Setting technical vision and roadmap across data and platform initiatives.",
-      "Leading engineering teams and establishing coding standards and CI/CD.",
-      "Driving architecture decisions for scalability and reliability.",
-    ],
-  },
-  {
-    company: "BD Calling IT LTD",
-    role: "Junior Frontend Developer",
-    location: "",
-    period: "March 2025 — September 2025",
+    period: "April 2025 — September 2025",
     url: "https://www.linkedin.com/company/bdcallingitltd",
     points: [
-      "Implemented responsive UI components with React/Next.js and Tailwind CSS.",
-      "Collaborated with backend teams to integrate REST APIs.",
-      "Improved Lighthouse scores through performance and accessibility fixes.",
+      "Implemented cost-effective solutions, resulting in a 20% reduction in project expenses.",
+      "Streamlined project workflows, enhancing overall efficiency by 25%.",
+      "Led a team of 20 people in delivering a complex engineering project on time and within budget.",
+      "Interviewed 250+ candidates to build the team.",
     ],
   },
   {
     company: "Hyperlink InfoSystem",
-    role: "Frontend Engineer (Intern)",
+    role: "Software Engineer Intern",
     location: "",
-    period: "August 2024 — March 2025",
+    period: "August 2024 — April 2025",
     url: "https://www.linkedin.com/company/hyperlinkinfosystem",
     points: [
-      "Built UI features under mentorship, focusing on reusable components.",
-      "Learned best practices for state management and code reviews.",
-      "Contributed to bug fixes and UI polish across projects.",
+      "Managed project timelines, reducing delivery times by 30%.",
+      "Spearheaded the adoption of cutting-edge engineering software, improving project accuracy by 15%.",
+      "Collaborated with cross-functional teams, enhancing project success rates by 10%.",
     ],
   },
 ];

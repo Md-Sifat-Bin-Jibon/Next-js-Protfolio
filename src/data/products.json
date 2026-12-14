@@ -1,0 +1,48 @@
+{
+  "company": { "name": "FluvoSoft", "url": "https://www.fluvosoft.com" },
+  "playDeveloperUrl": "https://play.google.com/store/apps/dev?id=8673019455685564114",
+  "products": [
+    {
+      "name": "Easy Invoice",
+      "type": "Web + Android",
+      "description": "Simple invoicing app to create, send and track professional invoices in minutes.",
+      "links": [
+        { "label": "Website", "url": "https://www.easyinvoiceweb.com" },
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.easy.invoice" }
+      ]
+    },
+    {
+      "name": "TeenyPDF",
+      "type": "Web + Android",
+      "description": "Lightweight PDF toolkit to compress, merge, split and convert PDFs.",
+      "links": [
+        { "label": "Website", "url": "https://www.teenypdf.com" },
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.teenypdf.www" }
+      ]
+    },
+    {
+      "name": "Kobe Gym Log",
+      "type": "Android App",
+      "description": "Workout journal and weight-lifting tracker for logging sets, reps, PRs and strength progress.",
+      "links": [
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.fluvosoft.kobe" }
+      ]
+    },
+    {
+      "name": "OneThing",
+      "type": "Android App",
+      "description": "Minimal sticky-notes home-screen widget that keeps your most important task in view.",
+      "links": [
+        { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.fluvosoft.onething" }
+      ]
+    },
+    {
+      "name": "CoinBee",
+      "type": "Web App",
+      "description": "Crypto market tracker with coin prices, market caps, volume, rankings and plain-English crypto guides.",
+      "links": [
+        { "label": "Website", "url": "https://www.coinbee.si" }
+      ]
+    }
+  ]
+}

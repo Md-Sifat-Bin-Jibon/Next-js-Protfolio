@@ -4,44 +4,81 @@ import React, { useState, useEffect } from "react";
 
 const hackathonAchievements = [
   {
-    name: "Harvard HSTL Hackathon 2025",
-    image: "/Hackathon achivements/md_sifat_bin_jibon_hackathon_Harvard_hstl_hackathon_2025.jpg",
-    alt: "Md Sifat Bin Jibon - Blockchain Developer in Bangladesh - Harvard HSTL Hackathon 2025 Achievement Certificate",
+    name: "Gigalogy Technopreneurship Batch 2",
+    position: "Champion",
+    prize: "150,000 BDT",
+    image: "/hackathon-achievements/md-sifat-bin-jibon-gigalogy-technopreneurship-batch-2-champion.webp",
+    alt: "Md Sifat Bin Jibon - Gigalogy Technopreneurship Batch 2 - Champion (150,000 BDT prize)",
   },
   {
-    name: "InnovateX Hackathon",
-    image: "/Hackathon achivements/md_sifat_bin_jibon_hackathon_innovatex.jpg",
-    alt: "Md Sifat Bin Jibon - Blockchain Developer in Bangladesh - InnovateX Hackathon Achievement Certificate",
+    name: "NASA Space Apps Challenge (Barishal Region)",
+    position: "Regional Champion",
+    prize: null,
+    image: "/hackathon-achievements/md-sifat-bin-jibon-nasa-space-apps-challenge-regional-champion.webp",
+    alt: "Md Sifat Bin Jibon - NASA Space Apps Challenge (Barishal Region) - Regional Champion",
   },
   {
-    name: "InnovateX Hackathon 2",
-    image: "/Hackathon achivements/md_sifat_bin_jibon_hackathon_innovatex_2.jpg",
-    alt: "Md Sifat Bin Jibon - Blockchain Developer in Bangladesh - InnovateX Hackathon Achievement Certificate 2",
+    name: "UIU Project Showcase",
+    position: "Champion",
+    prize: null,
+    image: "/hackathon-achievements/md-sifat-bin-jibon-uiu-project-showcase-champion.webp",
+    alt: "Md Sifat Bin Jibon - UIU Project Showcase - Champion",
   },
   {
-    name: "InnovateX Hackathon 3",
-    image: "/Hackathon achivements/md_sifat_bin_jibon_hackathon_innovatex_3.jpg",
-    alt: "Md Sifat Bin Jibon - Blockchain Developer in Bangladesh - InnovateX Hackathon Achievement Certificate 3",
+    name: "Tech Transfer Day 2026",
+    position: "Best Innovation Award",
+    prize: null,
+    image: "/hackathon-achievements/md-sifat-bin-jibon-tech-transfer-day-2026-best-innovation-award.webp",
+    alt: "Md Sifat Bin Jibon - Tech Transfer Day 2026 - Best Innovation Award",
   },
   {
-    name: "Innovation Hackathon 4.1",
-    image: "/Hackathon achivements/md_sifat_bin_jibon_hackathon_innovation_4.1.jpg.png",
-    alt: "Md Sifat Bin Jibon - Blockchain Developer in Bangladesh - Innovation Hackathon 4.1 Achievement Certificate",
-  },
-  {
-    name: "NextGen Hackathon",
-    image: "/Hackathon achivements/md_sifat_bin_jibon_hackathon_nextgen.jpg",
-    alt: "Md Sifat Bin Jibon - Blockchain Developer in Bangladesh - NextGen Hackathon Achievement Certificate",
-  },
-  {
-    name: "Salesforce Hackathon",
-    image: "/Hackathon achivements/md_sifat_bin_jibon_hackathon_salesforce_hackathon.jpg",
-    alt: "Md Sifat Bin Jibon - Blockchain Developer in Bangladesh - Salesforce Hackathon Achievement Certificate",
+    name: "InnovateX Hackathon 2025",
+    position: "1st Runner-up",
+    prize: "15,000 BDT",
+    image: "/hackathon-achievements/md-sifat-bin-jibon-innovatex-hackathon-2025-1st-runner-up.webp",
+    alt: "Md Sifat Bin Jibon - InnovateX Hackathon 2025 - 1st Runner-up (15,000 BDT prize)",
   },
   {
     name: "Technovation Hackathon",
-    image: "/Hackathon achivements/md_sifat_bin_jibon_hackathon_technovattion.jpg",
-    alt: "Md Sifat Bin Jibon - Blockchain Developer in Bangladesh - Technovation Hackathon Achievement Certificate",
+    position: "1st Runner-up",
+    prize: "10,000 BDT",
+    image: "/hackathon-achievements/md-sifat-bin-jibon-technovation-hackathon-1st-runner-up.webp",
+    alt: "Md Sifat Bin Jibon - Technovation Hackathon - 1st Runner-up (10,000 BDT prize)",
+  },
+  {
+    name: "NextGen Hackathon",
+    position: "3rd Position",
+    prize: "10,000 BDT",
+    image: "/hackathon-achievements/md-sifat-bin-jibon-nextgen-hackathon-3rd-position.webp",
+    alt: "Md Sifat Bin Jibon - NextGen Hackathon - 3rd Position (10,000 BDT prize)",
+  },
+  {
+    name: "Harvard HSTL Hackathon 2025",
+    position: "4th Position",
+    prize: null,
+    image: "/hackathon-achievements/md-sifat-bin-jibon-harvard-hstl-hackathon-2025-4th-position.webp",
+    alt: "Md Sifat Bin Jibon - Harvard HSTL Hackathon 2025 - 4th Position",
+  },
+  {
+    name: "Innovation Hackathon 4.1",
+    position: "6th Position",
+    prize: null,
+    image: "/hackathon-achievements/md-sifat-bin-jibon-innovation-hackathon-4-1-6th-position.webp",
+    alt: "Md Sifat Bin Jibon - Innovation Hackathon 4.1 - 6th Position",
+  },
+  {
+    name: "Automech Hackathon (IUT)",
+    position: "6th Position",
+    prize: null,
+    image: "/hackathon-achievements/md-sifat-bin-jibon-automech-hackathon-iut-6th-position.webp",
+    alt: "Md Sifat Bin Jibon - Automech Hackathon (IUT) - 6th Position",
+  },
+  {
+    name: "Salesforce Hackathon",
+    position: null,
+    prize: null,
+    image: "/hackathon-achievements/md-sifat-bin-jibon-salesforce-hackathon.webp",
+    alt: "Md Sifat Bin Jibon - Salesforce Hackathon",
   },
 ];
 
@@ -122,6 +159,7 @@ const HackathonAchievements = () => {
                   alt={achievement.alt}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   loading={index < 4 ? "eager" : "lazy"}
+                  decoding="async"
                   itemProp="image"
                   onError={(e) => {
                     e.target.style.opacity = "0.5";
@@ -156,9 +194,21 @@ const HackathonAchievements = () => {
                 >
                   {achievement.name}
                 </h3>
-                <p className="text-sm text-gray-500" itemProp="description">
-                  Achievement Certificate
-                </p>
+                <div className="flex flex-wrap gap-2 mt-2" itemProp="description">
+                  {achievement.position && (
+                    <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#dfb425]/15 text-[#8a6d0f] border border-[#dfb425]/40">
+                      {achievement.position}
+                    </span>
+                  )}
+                  {achievement.prize && (
+                    <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-green-50 text-green-700 border border-green-200">
+                      {achievement.prize}
+                    </span>
+                  )}
+                  {!achievement.position && !achievement.prize && (
+                    <span className="text-xs text-gray-500">Participant</span>
+                  )}
+                </div>
               </div>
 
               {/* Schema.org structured data */}
@@ -231,6 +281,11 @@ const HackathonAchievements = () => {
               <h3 className="text-xl font-semibold text-white">
                 {selectedImage.name}
               </h3>
+              {(selectedImage.position || selectedImage.prize) && (
+                <p className="text-sm text-[#dfb425] mt-1">
+                  {[selectedImage.position, selectedImage.prize].filter(Boolean).join(" · ")}
+                </p>
+              )}
             </div>
           </div>
         </div>
